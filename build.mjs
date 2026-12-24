@@ -156,11 +156,11 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예측보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
-  ['업무 자동화','2026년 업무 자동화 툴 완벽 비교: n8n vs Make vs Zapier, AI 에이전트 시대 실무 선택 가이드','https://insight231688.tistory.com/2'],
-  ['AI 도구 비교','2026년 ChatGPT·Claude·Gemini 완벽 비교: 무료 기능 차이부터 요금제·실무 선택 가이드','https://insight231688.tistory.com/1'],
-  ['AI 도구 비교','2026년 AI 검색엔진 완벽 비교: 퍼플렉시티 vs ChatGPT Search vs 구글 AI 모드 선택 가이드','https://insight231688.tistory.com/7'],
   ['AI 도구 비교','2026 AI 코딩 툴 비교: Cursor·Copilot·Windsurf·Claude Code 선택법','https://insight231688.tistory.com/8'],
-  ['IT·테크 트렌드','AI PC 온디바이스 AI 완벽 가이드 | 40+ TOPS NPU 기준과 인텔·AMD·퀄컴 비교','https://insight231688.tistory.com/6']
+  ['AI 도구 비교','2026년 AI 검색엔진 완벽 비교: 퍼플렉시티 vs ChatGPT Search vs 구글 AI 모드 선택 가이드','https://insight231688.tistory.com/7'],
+  ['IT·테크 트렌드','AI PC 온디바이스 AI 완벽 가이드 | 40+ TOPS NPU 기준과 인텔·AMD·퀄컴 비교','https://insight231688.tistory.com/6'],
+  ['업무 자동화','2026년 업무 자동화 툴 완벽 비교: n8n vs Make vs Zapier, AI 에이전트 시대 실무 선택 가이드','https://insight231688.tistory.com/2'],
+  ['AI 도구 비교','2026년 ChatGPT·Claude·Gemini 완벽 비교: 무료 기능 차이부터 요금제·실무 선택 가이드','https://insight231688.tistory.com/1']
 ];
 const archiveCards = articles => articles.map(([category,title,url])=>`<a class="blog-article-card" href="${url}" ${externalAttrs}><span>${category}</span><h4>${title}</h4><b>심층 칼럼 읽기 →</b></a>`).join('');
 const archiveSection = `<section class="section section-soft blog-archive-section"><div class="container"><div class="section-heading"><div><p class="eyebrow">TECHNICAL BLOG ARCHIVE</p><h2>공식 기술 블로그 · 심층 칼럼 아카이브</h2></div><p class="section-note">제조현장 적용 사례와 기술 선택 기준을 분야별로 모았음</p></div><div class="blog-archive-group"><h3>제조 AI · 스마트공장 · MES · 품질혁신 <a href="https://blog.naver.com/ksc7975" ${externalAttrs}>네이버 블로그 전체 보기</a></h3><div class="blog-article-grid">${archiveCards(naverArticles)}</div></div><div class="blog-archive-group"><h3>IT · AI 도구 · 업무 자동화 <a href="https://insight231688.tistory.com/" ${externalAttrs}>티스토리 전체 보기</a></h3><div class="blog-article-grid">${archiveCards(tistoryArticles)}</div></div><div class="blog-archive-group blogger-archive"><div><h3>안전 · 제조 · ESG 아카이브</h3><p>안전보건과 제조 현장, ESG 관련 실무 콘텐츠를 구글 블로거에서 확인할 수 있음</p></div><a class="button button-primary" href="https://safety-ready-note.blogspot.com" ${externalAttrs}>구글 블로거 바로가기</a></div></div></section>`;
