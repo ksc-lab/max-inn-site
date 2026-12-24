@@ -150,6 +150,7 @@ const deepLinks = {
 };
 const insightCards=insights.map(([id,cat,title,desc])=>`<article id="${id}" class="insight-article"><span>${cat}</span><h2>${title}</h2><p>${desc}</p><p class="muted">실무 안내 · 김순철 박사</p>${(deepLinks[id]||[]).map(link=>`<a class="deep-link" href="${link.url}" ${externalAttrs}>심층 칼럼 읽기 → <span>${link.label}</span></a>`).join('')}</article>`).join('');
 const naverArticles = [
+  ['10분경영','ISO 9001·45001 인증 비용과 절차 총정리 | 중소기업 지원금·준비서류','https://blog.naver.com/ksc7975/224529767647'],
   ['생산혁신','MES 도입 비용·구축 기간 총정리 | 중소기업 실패 원인·정부지원 체크리스트','https://blog.naver.com/ksc7975/224528450012'],
   ['공장관리','2027 스마트공장 지원사업 신청방법 총정리 | 지원금·자부담 비율·공장관리 준비서류 체크리스트','https://blog.naver.com/ksc7975/224526981164'],
   ['품질혁신','AI-SPC 품질혁신 실무 가이드 | 통계적 공정관리로 제조 불량률 줄이는 법','https://blog.naver.com/ksc7975/224525625633'],
