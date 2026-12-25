@@ -158,6 +158,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예측보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['IT·테크 트렌드','MCP 오류 해결: 인증·타임아웃·stdio 크래시 4가지 처방','https://insight231688.tistory.com/11'],
   ['업무 자동화','노트북LM 업무 자동화 실전 구축기: 주간 보고서·문서 요약 10분 세팅','https://insight231688.tistory.com/10'],
   ['AI 도구 비교','2026 AI 코딩 툴 비교: Cursor·Copilot·Windsurf·Claude Code 선택법','https://insight231688.tistory.com/8'],
   ['업무 자동화','MCP 업무 자동화 완벽 가이드 | 2026 AI 에이전트 연결 표준과 실무 도입법','https://insight231688.tistory.com/9'],
