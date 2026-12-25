@@ -155,7 +155,7 @@ const naverArticles = [
   ['10분경영','에코바디스 준비서류 총정리 | EcoVadis 평가항목·메달 기준·점수 올리는 법','https://blog.naver.com/ksc7975/224530114659'],
   ['공장관리','2027 스마트공장 지원사업 신청방법 총정리 | 지원금·자부담 비율·공장관리 준비서류 체크리스트','https://blog.naver.com/ksc7975/224526981164'],
   ['품질혁신','AI-SPC 품질혁신 실무 가이드 | 통계적 공정관리로 제조 불량률 줄이는 법','https://blog.naver.com/ksc7975/224525625633'],
-  ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예측보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
+  ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
   ['IT·테크 트렌드','MCP 오류 해결: 인증·타임아웃·stdio 크래시 4가지 처방','https://insight231688.tistory.com/11'],
