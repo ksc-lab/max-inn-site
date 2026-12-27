@@ -150,6 +150,7 @@ const deepLinks = {
 };
 const insightCards=insights.map(([id,cat,title,desc])=>`<article id="${id}" class="insight-article"><span>${cat}</span><h2>${title}</h2><p>${desc}</p><p class="muted">실무 안내 · 김순철 박사</p>${(deepLinks[id]||[]).map(link=>`<a class="deep-link" href="${link.url}" ${externalAttrs}>심층 칼럼 읽기 → <span>${link.label}</span></a>`).join('')}</article>`).join('');
 const naverArticles = [
+  ['생산혁신','2027 중소기업 정책자금 신청방법 총정리 | 1월 접수 일정·금리·한도','https://blog.naver.com/ksc7975/224532915280'],
   ['AI 경영','중소기업 혁신바우처·AI바우처 신청방법과 지원금액·자부담 총정리','https://blog.naver.com/ksc7975/224531822839'],
   ['공장관리','50인 미만 위험성평가 체크리스트와 중대재해처벌법 준비서류 총정리','https://blog.naver.com/ksc7975/224530786044'],
   ['10분경영','ISO 9001·45001 인증 비용과 절차 총정리 | 중소기업 지원금·준비서류','https://blog.naver.com/ksc7975/224529767647'],
