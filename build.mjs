@@ -161,6 +161,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['AI 도구 비교','AI 회의록 요약 툴 선택 기준: 클로바노트·다글로·노션 AI 실무 비교','https://insight231688.tistory.com/14'],
   ['IT·테크 트렌드','AI API 비용 절감 ROI 분석: LLM 라우팅·SLM 분업 도입 전후','https://insight231688.tistory.com/13'],
   ['IT·테크 트렌드','AI 사내 데이터 유출 방지, 학습 차단 설정의 함정과 해결법','https://insight231688.tistory.com/12'],
   ['IT·테크 트렌드','MCP 오류 해결: 인증·타임아웃·stdio 크래시 4가지 처방','https://insight231688.tistory.com/11'],
