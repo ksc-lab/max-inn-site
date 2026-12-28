@@ -150,6 +150,7 @@ const deepLinks = {
 };
 const insightCards=insights.map(([id,cat,title,desc])=>`<article id="${id}" class="insight-article"><span>${cat}</span><h2>${title}</h2><p>${desc}</p><p class="muted">실무 안내 · 김순철 박사</p>${(deepLinks[id]||[]).map(link=>`<a class="deep-link" href="${link.url}" ${externalAttrs}>심층 칼럼 읽기 → <span>${link.label}</span></a>`).join('')}</article>`).join('');
 const naverArticles = [
+  ['품질혁신','KS 인증 비용과 절차 총정리 | 준비서류·지원금·유효기간 4년 개정','https://blog.naver.com/ksc7975/224534383644'],
   ['생산혁신','2027 중소기업 정책자금 신청방법 총정리 | 1월 접수 일정·금리·한도','https://blog.naver.com/ksc7975/224532915280'],
   ['AI 경영','중소기업 혁신바우처·AI바우처 신청방법과 지원금액·자부담 총정리','https://blog.naver.com/ksc7975/224531822839'],
   ['공장관리','50인 미만 위험성평가 체크리스트와 중대재해처벌법 준비서류 총정리','https://blog.naver.com/ksc7975/224530786044'],
@@ -161,6 +162,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['업무 자동화','구글 시트 Gemini API 업무 자동화 구축기: Apps Script 실전 세팅','https://insight231688.tistory.com/15'],
   ['AI 도구 비교','AI 회의록 요약 툴 선택 기준: 클로바노트·다글로·노션 AI 실무 비교','https://insight231688.tistory.com/14'],
   ['IT·테크 트렌드','AI API 비용 절감 ROI 분석: LLM 라우팅·SLM 분업 도입 전후','https://insight231688.tistory.com/13'],
   ['IT·테크 트렌드','AI 사내 데이터 유출 방지, 학습 차단 설정의 함정과 해결법','https://insight231688.tistory.com/12'],
