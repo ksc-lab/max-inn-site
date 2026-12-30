@@ -150,6 +150,7 @@ const deepLinks = {
 };
 const insightCards=insights.map(([id,cat,title,desc])=>`<article id="${id}" class="insight-article"><span>${cat}</span><h2>${title}</h2><p>${desc}</p><p class="muted">실무 안내 · 김순철 박사</p>${(deepLinks[id]||[]).map(link=>`<a class="deep-link" href="${link.url}" ${externalAttrs}>심층 칼럼 읽기 → <span>${link.label}</span></a>`).join('')}</article>`).join('');
 const naverArticles = [
+  ['공장관리','중소기업 탄소중립 설비투자 지원사업 신청방법과 자부담·체크리스트','https://blog.naver.com/ksc7975/224535801798'],
   ['생산혁신','경기TP 제조로봇 도입지원사업 총정리 | 2027 공고·고도화 현장평가 팁','https://blog.naver.com/ksc7975/224535152067'],
   ['품질혁신','KS 인증 비용과 절차 총정리 | 준비서류·지원금·유효기간 4년 개정','https://blog.naver.com/ksc7975/224534383644'],
   ['생산혁신','2027 중소기업 정책자금 신청방법 총정리 | 1월 접수 일정·금리·한도','https://blog.naver.com/ksc7975/224532915280'],
@@ -163,6 +164,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['AI 도구 비교','Gamma·Canva·Copilot PPT 깨짐·한글 폰트 오류 해결법과 실무 선택 기준','https://insight231688.tistory.com/16'],
   ['업무 자동화','구글 시트 Gemini API 업무 자동화 구축기: Apps Script 실전 세팅','https://insight231688.tistory.com/15'],
   ['AI 도구 비교','AI 회의록 요약 툴 선택 기준: 클로바노트·다글로·노션 AI 실무 비교','https://insight231688.tistory.com/14'],
   ['IT·테크 트렌드','AI API 비용 절감 ROI 분석: LLM 라우팅·SLM 분업 도입 전후','https://insight231688.tistory.com/13'],
