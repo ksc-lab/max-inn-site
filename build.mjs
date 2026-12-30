@@ -165,6 +165,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['AI 도구 비교','Make.com vs Zapier vs n8n 요금제 실측: 과금 단위 차이와 선택 기준','https://insight231688.tistory.com/19'],
   ['업무 자동화','매트리쿨(Metricool) 무료 플랜 월 20건 한도 실측과 SNS 예약발행 툴 선택 기준','https://insight231688.tistory.com/18'],
   ['업무 자동화','PDF 견적서 엑셀 자동 입력 ROI: AI OCR·Copilot·파이썬 실측 비교','https://insight231688.tistory.com/17'],
   ['AI 도구 비교','Gamma·Canva·Copilot PPT 깨짐·한글 폰트 오류 해결법과 실무 선택 기준','https://insight231688.tistory.com/16'],
