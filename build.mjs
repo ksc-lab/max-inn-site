@@ -150,6 +150,7 @@ const deepLinks = {
 };
 const insightCards=insights.map(([id,cat,title,desc])=>`<article id="${id}" class="insight-article"><span>${cat}</span><h2>${title}</h2><p>${desc}</p><p class="muted">실무 안내 · 김순철 박사</p>${(deepLinks[id]||[]).map(link=>`<a class="deep-link" href="${link.url}" ${externalAttrs}>심층 칼럼 읽기 → <span>${link.label}</span></a>`).join('')}</article>`).join('');
 const naverArticles = [
+  ['AI 경영','제조 AI 예지보전 도입 실패 원인과 데이터 정비 3원칙 총정리','https://blog.naver.com/ksc7975/224538971564'],
   ['AI 경영','중소기업 AI 교육 지원금 2027 신청방법 | 사업주훈련·AI훈련코치 총정리','https://blog.naver.com/ksc7975/224537173022'],
   ['공장관리','중소기업 탄소중립 설비투자 지원사업 신청방법과 자부담·체크리스트','https://blog.naver.com/ksc7975/224535801798'],
   ['생산혁신','경기TP 제조로봇 도입지원사업 총정리 | 2027 공고·고도화 현장평가 팁','https://blog.naver.com/ksc7975/224535152067'],
