@@ -150,6 +150,7 @@ const deepLinks = {
 };
 const insightCards=insights.map(([id,cat,title,desc])=>`<article id="${id}" class="insight-article"><span>${cat}</span><h2>${title}</h2><p>${desc}</p><p class="muted">실무 안내 · 김순철 박사</p>${(deepLinks[id]||[]).map(link=>`<a class="deep-link" href="${link.url}" ${externalAttrs}>심층 칼럼 읽기 → <span>${link.label}</span></a>`).join('')}</article>`).join('');
 const naverArticles = [
+  ['품질혁신','2027 품질경영기사 시험일정 총정리 | 응시자격·합격률·필기 실기 공부법','https://blog.naver.com/ksc7975/224539717849'],
   ['AI 경영','제조 AI 예지보전 도입 실패 원인과 데이터 정비 3원칙 총정리','https://blog.naver.com/ksc7975/224538971564'],
   ['AI 경영','중소기업 AI 교육 지원금 2027 신청방법 | 사업주훈련·AI훈련코치 총정리','https://blog.naver.com/ksc7975/224537173022'],
   ['공장관리','중소기업 탄소중립 설비투자 지원사업 신청방법과 자부담·체크리스트','https://blog.naver.com/ksc7975/224535801798'],
@@ -166,6 +167,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['IT·테크 트렌드','로컬 LLM VRAM 부족·속도 저하 오류 해결: Ollama·LM Studio 최적화 실측','https://insight231688.tistory.com/24'],
   ['업무 자동화','1원고 멀티채널(OSMU) 자동화 비용 실측: RSS·Make.com·Python 조합 vs 올인원 유료 툴','https://insight231688.tistory.com/23'],
   ['AI 도구 비교','노션 AI vs 옵시디언 vs 원노트 요금제·저장방식 실측 비교 (2027 의사결정 기준)','https://insight231688.tistory.com/22'],
   ['IT·테크 트렌드','Apps Script Gemini API 429 오류 해결법: 무료 한도·지수 백오프 코드·Gmail 배치 제한 실측','https://insight231688.tistory.com/21'],
