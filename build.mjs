@@ -166,6 +166,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['IT·테크 트렌드','Apps Script Gemini API 429 오류 해결법: 무료 한도·지수 백오프 코드·Gmail 배치 제한 실측','https://insight231688.tistory.com/21'],
   ['IT·테크 트렌드','2027년 기업용 AI 에이전트 보안·MCP 권한 관리 체크리스트 (유출·장애 예방 기준)','https://insight231688.tistory.com/20'],
   ['AI 도구 비교','Make.com vs Zapier vs n8n 요금제 실측: 과금 단위 차이와 선택 기준','https://insight231688.tistory.com/19'],
   ['업무 자동화','매트리쿨(Metricool) 무료 플랜 월 20건 한도 실측과 SNS 예약발행 툴 선택 기준','https://insight231688.tistory.com/18'],
