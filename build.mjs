@@ -204,5 +204,6 @@ fs.writeFileSync(path.join(ROOT,'privacy','index.html'),page({title:`개인정�
 const urls=['/','/consulting/','/about/','/cases/','/insights/','/contact/','/privacy/',...categories.map(c=>`/consulting/${c.slug}/`)];
 fs.writeFileSync(path.join(ROOT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(u=>`<url><loc>${ORIGIN}${u}</loc></url>`).join('')}</urlset>\n`);
 fs.writeFileSync(path.join(ROOT,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`);
+fs.writeFileSync(path.join(ROOT,'ads.txt'),`google.com, pub-4025947007185209, DIRECT, f08c47fec0942fa0\n`);
 fs.writeFileSync(path.join(ROOT,'llms.txt'),`# ${SITE_NAME}\n\n> 중소·중견 제조기업의 제조혁신·경영진단 컨설팅 안내임.\n\n## 주요 분야\n${categories.map(c=>`- [${c.title}](${slugUrl(c.slug)}): ${c.short}`).join('\n')}\n\n## 주요 페이지\n- [전체 컨설팅 분야](${ORIGIN}/consulting/)\n- [실무자료](${ORIGIN}/insights/)\n- [컨설턴트 소개](${ORIGIN}/about/)\n- [상담 요청](${ORIGIN}/contact/)\n\n정확한 범위와 최신 기준은 각 페이지와 공식 원문을 확인해야 함.\n`);
 console.log(`Built ${urls.length} HTML pages in ${ROOT}`);
