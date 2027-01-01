@@ -150,6 +150,7 @@ const deepLinks = {
 };
 const insightCards=insights.map(([id,cat,title,desc])=>`<article id="${id}" class="insight-article"><span>${cat}</span><h2>${title}</h2><p>${desc}</p><p class="muted">실무 안내 · 김순철 박사</p>${(deepLinks[id]||[]).map(link=>`<a class="deep-link" href="${link.url}" ${externalAttrs}>심층 칼럼 읽기 → <span>${link.label}</span></a>`).join('')}</article>`).join('');
 const naverArticles = [
+  ['10분경영','2027 스마트공장(1/6 마감)·AI 바우처 지원금액 총정리 & 사업계획서 PSST 체크리스트','https://blog.naver.com/ksc7975/224540112476'],
   ['생산혁신','스마트공장 공급기업 선정 실패 원인과 3사 비교·TCO 체크리스트 7항목','https://blog.naver.com/ksc7975/224540088507'],
   ['품질혁신','2027 품질경영기사 시험일정 총정리 | 응시자격·합격률·필기 실기 공부법','https://blog.naver.com/ksc7975/224539717849'],
   ['AI 경영','제조 AI 예지보전 도입 실패 원인과 데이터 정비 3원칙 총정리','https://blog.naver.com/ksc7975/224538971564'],
