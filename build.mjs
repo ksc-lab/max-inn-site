@@ -170,6 +170,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['업무 자동화','2027 스마트공장 vs AI 바우처 비교: 접수 전 PSST·TCO 체크 5가지','https://insight231688.tistory.com/26'],
   ['AI 도구 비교','구글 워크스페이스 Gemini vs Copilot 10인 팀 도입 비용·ROI 비교','https://insight231688.tistory.com/25'],
   ['IT·테크 트렌드','로컬 LLM VRAM 부족·속도 저하 오류 해결: Ollama·LM Studio 최적화 실측','https://insight231688.tistory.com/24'],
   ['업무 자동화','1원고 멀티채널(OSMU) 자동화 비용 실측: RSS·Make.com·Python 조합 vs 올인원 유료 툴','https://insight231688.tistory.com/23'],
