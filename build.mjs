@@ -150,6 +150,7 @@ const deepLinks = {
 };
 const insightCards=insights.map(([id,cat,title,desc])=>`<article id="${id}" class="insight-article"><span>${cat}</span><h2>${title}</h2><p>${desc}</p><p class="muted">실무 안내 · 김순철 박사</p>${(deepLinks[id]||[]).map(link=>`<a class="deep-link" href="${link.url}" ${externalAttrs}>심층 칼럼 읽기 → <span>${link.label}</span></a>`).join('')}</article>`).join('');
 const naverArticles = [
+  ['공장관리','2027 산업안전보건법 개정 총정리 | 공장 법정의무교육·작업환경측정 체크리스트','https://blog.naver.com/ksc7975/224540828203'],
   ['10분경영','2027 스마트공장(1/6 마감)·AI 바우처 지원금액 총정리 & 사업계획서 PSST 체크리스트','https://blog.naver.com/ksc7975/224540112476'],
   ['생산혁신','스마트공장 공급기업 선정 실패 원인과 3사 비교·TCO 체크리스트 7항목','https://blog.naver.com/ksc7975/224540088507'],
   ['품질혁신','2027 품질경영기사 시험일정 총정리 | 응시자격·합격률·필기 실기 공부법','https://blog.naver.com/ksc7975/224539717849'],
@@ -169,6 +170,7 @@ const naverArticles = [
   ['AI 경영','중소 제조기업 제조 AI 도입 가이드 | AI 비전검사와 예지보전, 어디부터 시작할까?','https://blog.naver.com/ksc7975/224525381948']
 ];
 const tistoryArticles = [
+  ['AI 도구 비교','구글 워크스페이스 Gemini vs Copilot 10인 팀 도입 비용·ROI 비교','https://insight231688.tistory.com/25'],
   ['IT·테크 트렌드','로컬 LLM VRAM 부족·속도 저하 오류 해결: Ollama·LM Studio 최적화 실측','https://insight231688.tistory.com/24'],
   ['업무 자동화','1원고 멀티채널(OSMU) 자동화 비용 실측: RSS·Make.com·Python 조합 vs 올인원 유료 툴','https://insight231688.tistory.com/23'],
   ['AI 도구 비교','노션 AI vs 옵시디언 vs 원노트 요금제·저장방식 실측 비교 (2027 의사결정 기준)','https://insight231688.tistory.com/22'],
